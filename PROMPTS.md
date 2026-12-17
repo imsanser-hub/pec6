@@ -4,7 +4,7 @@ Una entrada por paso. Sirve para el README y para la comparación con el proyect
 
 ## Modelo y prueba de imagen
 - Modelo elegido en /models: 
-- ¿Describió bien wireframe_Mundo_explorable.png? (sí / no): 
+- ¿Describió bien referencias/diseno/03-proyectos.png? (sí / no): 
 
 ## Paso 1 · Base: estilos, header y footer
 - Hora: 
@@ -15,7 +15,7 @@ Una entrada por paso. Sirve para el README y para la comparación con el proyect
 - Qué le volví a pedir: 
 - /undo usados: 
 
-## Paso 2 · Página de inicio
+## Paso 2 · Home
 - Hora: 
 - Modelo: 
 - Prompt: 
@@ -24,7 +24,7 @@ Una entrada por paso. Sirve para el README y para la comparación con el proyect
 - Qué le volví a pedir: 
 - /undo usados: 
 
-## Paso 3 · Mundo del taller (con fondo y parallax)
+## Paso 3 · Proyectos: rejilla e índice
 - Hora: 
 - Modelo: 
 - Prompt: 
@@ -33,4 +33,4 @@ Una entrada por paso. Sirve para el README y para la comparación con el proyect
 - Qué le volví a pedir: 
 - /undo usados: 
 
-(Copia el bloque para los pasos 4 a 12.)
+(Copia el bloque para los pasos 4 a 10.)
