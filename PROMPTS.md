@@ -6,6 +6,9 @@ Una entrada por paso. Sirve para el README y para la comparación con el proyect
 - Modelo elegido en /models: 
 - ¿Describió bien referencias/diseno/03-proyectos.png? (sí / no): 
 
+## Prompt 0 · Reglas (pegar al empezar cada conversación)
+(Pega aquí el mensaje de reglas del punto 4 de la guía, con tu fuente de títulos.)
+
 ## Paso 1 · Base: estilos, header y footer
 - Hora: 
 - Modelo: 
