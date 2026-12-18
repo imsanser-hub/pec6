@@ -1,0 +1,163 @@
+﻿<!-- IA -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bozzo Arquitectos</title>
+  <!-- IA -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html" aria-label="Bozzo Arquitectos, inicio">
+        <img class="site-header__logo" src="assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="150" height="40">
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__list etiqueta">
+          <li class="site-nav__item"><a class="site-nav__link" href="proyectos.html">Proyectos</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="estudio.html">Estudio</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="site-header__cta etiqueta" href="contacto.html">
+        <span class="site-header__cta-text">Contactar</span>
+        <span class="site-header__cta-arrow" aria-hidden="true">&nearr;</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="site-main" id="contenido-principal">
+    <section class="home-hero" aria-labelledby="home-hero-title">
+      <div class="home-hero__top">
+        <h1 class="home-hero__title" id="home-hero-title">
+          <span class="home-hero__title-line">bozzo</span>
+          <span class="home-hero__title-line home-hero__title-line--gris">arquitectos</span>
+        </h1>
+        <p class="home-hero__subtitle">Arquitectura e ingeniería con un enfoque integral</p>
+      </div>
+      <figure class="home-hero__media">
+        <img class="home-hero__image" src="assets/img/home-1.png" alt="I.E.S. La Solana" width="1600" height="900">
+      </figure>
+    </section>
+
+    <section class="home-projects" aria-labelledby="home-projects-title">
+      <div class="home-projects__header">
+        <h2 class="home-projects__title" id="home-projects-title">Obra seleccionada</h2>
+      </div>
+
+      <div class="home-projects__grid">
+        <article class="project-card project-card--offset-down">
+          <a class="project-card__link" href="proyectos.html">
+            <figure class="project-card__media">
+              <img class="project-card__image" src="assets/img/32-viviendas-puerto-real.png" alt="32 viviendas en Puerto Real" width="900" height="1200">
+            </figure>
+            <div class="project-card__info">
+              <p class="project-card__name"><span class="project-card__number">02</span> 32 viviendas en Puerto Real</p>
+              <p class="project-card__meta texto">Cádiz · Residencial</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card project-card--offset-up">
+          <a class="project-card__link" href="proyectos.html">
+            <figure class="project-card__media">
+              <img class="project-card__image" src="assets/img/centro-civico-puerto-real.png" alt="Centro Cívico en Puerto Real" width="900" height="1200">
+            </figure>
+            <div class="project-card__info">
+              <p class="project-card__name"><span class="project-card__number">03</span> Centro Cívico en Puerto Real</p>
+              <p class="project-card__meta texto">Cádiz · Equipamiento</p>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <div class="home-projects__footer">
+        <a class="button-link etiqueta" href="proyectos.html">
+          <span class="button-link__text">Ver todos los proyectos</span>
+          <span class="button-link__arrow" aria-hidden="true">&nearr;</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="home-about" aria-labelledby="home-about-title">
+      <div class="home-about__inner">
+        <p class="home-about__eyebrow etiqueta">Quiénes somos</p>
+        <div class="home-about__content">
+          <h2 class="home-about__title sr-only" id="home-about-title">Quiénes somos</h2>
+          <p class="home-about__text">bozzo arquitectos es una empresa con sede en Sevilla, España, y vocación internacional. Dedicada a la prestación de servicios de arquitectura e ingeniería, dentro de un enfoque integral, comprometida con la calidad, el cumplimiento y la eficiencia en la realización de cada una de sus actividades. Con más de 20 años de experiencia, hemos concebido proyectos innovadores, contemporáneos y funcionales.</p>
+          <a class="button-link etiqueta" href="estudio.html">
+            <span class="button-link__text">Ver estudio</span>
+            <span class="button-link__arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IA -->
+    <section class="destacados" aria-labelledby="destacados-title">
+      <div class="destacados__inner">
+        <h2 class="destacados__title" id="destacados-title">Proyectos destacados</h2>
+        <div class="destacados__listado">
+          <span class="destacados__linea" aria-hidden="true"></span>
+          <ul class="destacados__lista">
+            <li class="destacados__item">
+              <a class="destacados__enlace" href="proyectos/112-granada.html">
+                <h3 class="destacados__nombre">112 Granada</h3>
+                <p class="destacados__texto texto">Granada / Equipamiento</p>
+              </a>
+            </li>
+            <li class="destacados__item">
+              <a class="destacados__enlace" href="proyectos/luis-montoto.html">
+                <h3 class="destacados__nombre">Viviendas en Luis Montoto</h3>
+                <p class="destacados__texto texto">Sevilla / Residencial · Rehabilitación</p>
+              </a>
+            </li>
+            <li class="destacados__item">
+              <a class="destacados__enlace" href="proyectos/ies-la-solana.html">
+                <h3 class="destacados__nombre">I.E.S. La Solana</h3>
+                <p class="destacados__texto texto">Ciudad Real / Educativo</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__marca" aria-label="Bozzo Arquitectos">
+        <span class="site-footer__marca-linea">Bozzo</span>
+        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">Arquitectos</span>
+      </p>
+
+      <div class="site-footer__bottom">
+        <p class="site-footer__copy texto">&copy; 2026 Bozzo Arquitectos.<br>Rediseño conceptual no oficial · ejercicio académico.</p>
+
+        <ul class="site-footer__nav-list texto-mayus">
+          <li><a class="site-footer__link" href="estudio.html">Estudio</a></li>
+          <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
+        </ul>
+
+        <ul class="site-footer__social texto-mayus">
+          <li><a class="site-footer__link" href="#">Instagram</a></li>
+          <li><a class="site-footer__link" href="#">LinkedIn</a></li>
+        </ul>
+
+        <a class="site-footer__legal texto-mayus" href="#">Aviso legal</a>
+        <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
