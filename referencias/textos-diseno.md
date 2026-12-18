@@ -158,6 +158,6 @@ y notas de maquetación. Copia los textos tal cual: no inventes ninguno.
 4. Bloque "Ficha del proyecto" (pares etiqueta / valor):
    - Ubicación — Sevilla
    - Tipología — Residencial · Rehabilitación
-5. Foto grande (668 px de alto a 1440) con pie de foto: "Viviendas en Luis Montoto, Sevilla".
+5. Foto grande (668 px de alto a 1440) con un pie de foto corto (nombre del proyecto y ciudad).
 
 Las otras 9 fichas copian esta estructura cambiando número, nombre, ubicación y tipología con los datos de la tabla de Proyectos. No inventes descripciones: si una ficha necesita más texto, deja "[texto pendiente]".
