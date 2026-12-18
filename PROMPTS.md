@@ -120,3 +120,34 @@ MEDIDAS (Figma a 1440 px; usa las variables del :root):
 - Responsive: a 768px o menos, las 3 obras en columna con gap 24px y padding lateral 24px.
 
 Marca el código nuevo con /* IA */. Al terminar, dime qué archivos has cambiado.
+
+<!-- comentario 7 -->
+Añade el link a la tipografia de montserrat: 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+
+<!-- cambios font -->
+No uses @font-face ni archivos locales: borra cualquier @font-face y cualquier referencia a assets/fonts que hayas puesto.
+En el head de TODAS las páginas (index, estudio, proyectos, contacto y todas las de proyectos/), justo antes del enlace a styles.css, pon los dos "preconnect" de Google Fonts (fonts.googleapis.com y fonts.gstatic.com con crossorigin) y la hoja de estilos de Google Fonts con esta dirección:
+https://fonts.googleapis.com/css2?family=Inter:wght@200;300&family=Montserrat:wght@400;500&display=swap
+Después aplica el resto de mi prompt de tipografía (estilos Body, Body mayúsculas y Label).
+
+<!-- medidas de imagenes -->
+Arregla las imágenes de todas las páginas con @referencias/medidas-diseno.md. No cambies textos.
+
+1. Cambia las rutas .png por .jpg en todas las fotos (el logo sigue igual).
+2. Cada etiqueta img lleva width y height con las medidas del hueco en Figma, alt descriptivo y loading="lazy" (menos la foto del hero, que lleva fetchpriority="high").
+3. Cada imagen: width 100%, height auto, display block, object-fit cover y aspect-ratio con el tamaño exacto de su hueco:
+- Home hero, ies-la-solana.jpg: 1312 / 596
+- Home tarjeta 02, 32-viviendas-puerto-real.jpg: 802 / 472
+- Home tarjeta 03, centro-civico-puerto-real.jpg: 480 / 348 (bajada 124px respecto a la 02)
+- Proyectos: 02 → 480/480 · 03 → 480/438 · 04 viviendas-luis-montoto → 960/470 · 06 112-jaen → 480/453 · 07 ies-la-solana → 480/453 · 09 ies-campo-de-criptana → 480/473 · 10 20-20-viviendas-camas → 480/372 · foto final "Obras seleccionadas" → 960/367
+- Estudio: 112-granada → 898/560 y ies-campo-de-criptana → 438/560, en fila con gap 24px
+- Ficha luis-montoto: viviendas-luis-montoto → 1002/668 (ruta ../assets/img/)
+4. Si una imagen no existe en assets/img, deja un hueco gris (#ecebe7) con el mismo aspect-ratio y dímelo.
+5. Logo: altura 33px y width auto (no lo estires a 150×40).
+6. En móvil (≤768px) todas las fotos a ancho completo y sin desplazamientos.
+Marca lo nuevo con /* IA */ y dime qué archivos cambiaste.
+
+<!--  -->
