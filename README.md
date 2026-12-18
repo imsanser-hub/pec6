@@ -1,6 +1,6 @@
-# El taller de Isa Sans · Proyecto con IA (PEC 06)
+# bozzo arquitectos · Proyecto con IA (PEC 06)
 
-Portfolio-juego: se explora un taller ilustrado; cada objeto abre un proyecto y con los
-seis se desbloquea el contacto.
+Rediseño conceptual no oficial de la web del estudio bozzo arquitectos (Sevilla),
+hecho con opencode como ejercicio académico.
 
 > En construcción. Este README se completa al final con la plantilla del punto 9 de la guía.

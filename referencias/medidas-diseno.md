@@ -77,11 +77,14 @@ Todo con margen lateral de **64 px** (contenido de 1312 px).
    - Etiqueta "Quiénes somos" a la izquierda (columna de 242 px).
    - El texto empieza en x = 374 (310 px desde el margen): bloque de **1002 px** de ancho. Inter Light 24 px, unas 5 líneas (175 px de alto).
    - "Ver estudio →" **20 px** debajo del texto.
-4. **Hablemos de tu proyecto** (577 px de alto, padding-top ~125 px)
-   - Dos columnas: texto de **672 px** a la izquierda y formulario de **560 px** a la derecha (hueco de 80 px).
-   - Título "Hablemos de tu proyecto": Display M 44 px (672 × 64).
-   - Bloque "Estudio" **25 px** debajo del título: 216 px de ancho, etiqueta y dirección (Montserrat 12, 3 líneas).
-   - Formulario: 4 campos de 61 px separados **24 px**; debajo, fila de envío de 40 px (casilla a la izquierda, botón de 154 × 40 a la derecha).
+4. **Proyectos destacados** (315 px de alto; sustituye al antiguo bloque de contacto)
+   - Fondo `#ecebe7` a todo el ancho. Padding **72 px** arriba y abajo, **64 px** a los lados.
+   - `display:flex; flex-direction:column; gap: 40px`.
+   - Título "PROYECTOS DESTACADOS": Inter Light **44 px**, mayúsculas, `line-height: 1.08`, `letter-spacing: -0.66px`.
+   - Bloque de obras (`flex-direction:column; gap: 24px`):
+     - Línea de 1 px a todo el ancho, color `#141414` con opacidad 0.24.
+     - Fila de 3 obras: `display:flex; gap: 56px`, cada obra `flex: 1` (400 px de ancho a 1440).
+     - Cada obra: nombre en Inter Light **24 px** (`line-height: 1.25`, `letter-spacing: -0.12px`) y, **8 px** debajo, "ciudad / tipología" en Montserrat 12 px (`line-height: 1.65`). Todo en `#141414`, sin fotos.
 5. **Footer corto** de 103 px (ver sección 4).
 
 ## 6. Estudio (estudio.html)
