@@ -177,3 +177,14 @@ Arregla 3 cosas, marca /* IA + CORREGIDO */:
 1. index.html usa css/home.css y la cabecera (.site-header y todas sus clases: __inner, __brand, __logo, site-nav, site-nav__link, site-header__cta…) no tiene estilos ahí. Copia a css/home.css TODAS las reglas de esas clases que hay en css/styles.css, incluidas las de sus media queries, para que se vea igual que en proyectos.html.
 2. En index.html, la sección "El estudio" no tiene margen lateral: métela dentro del mismo contenedor que "Espacios en detalle" (mismo max-width y padding lateral).
 3. En css/styles.css, dentro de las media queries de tablet (max-width 1024px) y móvil (max-width 768px), pon en TODOS los .proyectos-rejilla__item: grid-column: auto; grid-row: auto; margin-top: 0. Comprueba que a 390px de ancho nada se sale de la pantalla.
+
+<!-- fundidos -->
+Añade en js/main.js una sección // APARECER: las fotos y los títulos aparecen con un fundido
+suave al entrar en pantalla, usando IntersectionObserver. Desactívalo con prefers-reduced-motion.
+Y haz que "VOLVER ARRIBA ↑" suba con desplazamiento suave.
+
+<!-- revision -->
+Revisa todo el proyecto como lo haría un profesor de maquetación: clases de HTML que no existan
+en el CSS o al revés, reglas CSS duplicadas o sin uso, enlaces e imágenes rotos (también en
+proyectos/), imágenes sin alt, problemas de accesibilidad con teclado, errores de JS en consola y
+textos que no estén en los diseños. Dame una lista; no cambies nada.
