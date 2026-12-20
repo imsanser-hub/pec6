@@ -55,15 +55,13 @@ y notas de maquetación. Copia los textos tal cual: no inventes ninguno.
    - Etiqueta: "Quiénes somos"
    - Texto: "bozzo arquitectos es una empresa con sede en Sevilla, España, y vocación internacional. Dedicada a la prestación de servicios de arquitectura e ingeniería, dentro de un enfoque integral, comprometida con la calidad, el cumplimiento y la eficiencia en la realización de cada una de sus actividades. Con más de 20 años de experiencia, hemos concebido proyectos innovadores, contemporáneos y funcionales."
    - Enlace: "Ver estudio →" (a estudio.html)
-4. **Hablemos de tu proyecto** (dos columnas)
-   - Izquierda: título "Hablemos de tu proyecto"; bloque "Estudio": "C/ Industria, nº 3. Edificio Metropol 2 / 2ª planta, módulo 26. Parque PISA / Mairena del Aljarafe, Sevilla"
-   - Derecha: formulario
-     - Nombre * (placeholder "Tu nombre")
-     - Email * (placeholder "tu@correo.com")
-     - Asunto (placeholder "Nuevo proyecto")
-     - Mensaje (placeholder "Cuéntanos qué quieres construir…")
-     - Casilla: "Acepto la política de privacidad"
-     - Botón: "Enviar mensaje →"
+4. **Proyectos destacados** (sustituye al antiguo bloque de contacto de la Home)
+   - Título: "PROYECTOS DESTACADOS" (en mayúsculas)
+   - Línea fina y, debajo, tres obras en fila. Cada una: nombre + "ciudad / tipología":
+     - "112 Granada" · "Granada / Equipamiento"
+     - "Viviendas en Luis Montoto" · "Sevilla / Residencial · Rehabilitación"
+     - "I.E.S. La Solana" · "Ciudad Real / Educativo"
+   - Cada obra enlaza a su ficha en proyectos/.
 5. **Pie** (ver arriba)
 
 ---
