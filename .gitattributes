@@ -1,0 +1,21 @@
+# Git normaliza los saltos de línea de los archivos de texto (Windows CRLF / Mac-Linux LF)
+* text=auto
+
+# Código y texto
+*.html text diff=html
+*.css  text diff=css
+*.js   text
+*.md   text diff=markdown
+*.json text
+*.svg  text
+
+# Binarios: sin conversión ni diff de texto
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.ico  binary
+*.woff binary
+*.woff2 binary
+*.pdf  binary
