@@ -15,33 +15,25 @@
 <body>
   <a class="saltar-contenido" href="#portada">Saltar al contenido</a>
 
-  <header class="cabecera">
-    <div class="cabecera__inner contenedor">
-      <a class="cabecera__logo-enlace" href="index.html" aria-label="Bozzo Arquitectos, inicio">
-        <img class="cabecera__logo" src="assets/img/home/bozzo-logo.png" alt="Bozzo Arquitectos" width="199" height="33">
+  <!-- IA -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html" aria-label="Bozzo Arquitectos, inicio">
+        <img class="site-header__logo" src="assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="141" height="33">
       </a>
 
-      <button class="cabecera__menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
-        <span class="cabecera__menu-texto">Menú</span>
-        <svg class="cabecera__menu-icono cabecera__menu-icono--abrir" viewBox="0 0 24 24" aria-hidden="true">
-          <line class="cabecera__menu-icono-linea" x1="3" y1="7" x2="21" y2="7"></line>
-          <line class="cabecera__menu-icono-linea" x1="3" y1="12" x2="21" y2="12"></line>
-          <line class="cabecera__menu-icono-linea" x1="3" y1="17" x2="21" y2="17"></line>
-        </svg>
-        <svg class="cabecera__menu-icono cabecera__menu-icono--cerrar" viewBox="0 0 24 24" aria-hidden="true" hidden>
-          <line class="cabecera__menu-icono-linea" x1="4" y1="4" x2="20" y2="20"></line>
-          <line class="cabecera__menu-icono-linea" x1="20" y1="4" x2="4" y2="20"></line>
-        </svg>
-      </button>
-
-      <nav class="cabecera__menu" id="menu-principal" aria-label="Navegación principal" hidden>
-        <ul class="cabecera__menu-lista">
-          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="index.html">Inicio</a></li>
-          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="estudio.html">Estudio</a></li>
-          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="proyectos.html">Proyectos</a></li>
-          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="contacto.html">Contacto</a></li>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="site-nav__list etiqueta">
+          <li class="site-nav__item"><a class="site-nav__link" href="proyectos.html">Proyectos</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="estudio.html">Estudio</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
+
+      <a class="site-header__cta etiqueta" href="contacto.html">
+        <span class="site-header__cta-text">Contactar</span>
+        <span class="site-header__cta-arrow" aria-hidden="true">&nearr;</span>
+      </a>
     </div>
   </header>
 
