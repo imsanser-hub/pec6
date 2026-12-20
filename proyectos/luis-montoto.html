@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luis Montoto | Bozzo Arquitectos</title>
+  <title>Viviendas en Luis Montoto | Bozzo Arquitectos</title>
   <!-- IA -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,13 +13,29 @@
   <script src="../js/main.js" defer></script>
 </head>
 <body>
+  <!-- IA -->
+  <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a>
+
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-header__brand" href="../index.html" aria-label="Bozzo Arquitectos, inicio">
         <img class="site-header__logo" src="../assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="141" height="33">
       </a>
 
-      <nav class="site-nav" aria-label="NavegaciÃ³n principal">
+      <button class="site-header__menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="site-header__menu-texto">Menú</span>
+        <svg class="site-header__menu-icono site-header__menu-icono--abrir" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="site-header__menu-icono-linea" x1="3" y1="7" x2="21" y2="7"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="12" x2="21" y2="12"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <svg class="site-header__menu-icono site-header__menu-icono--cerrar" viewBox="0 0 24 24" aria-hidden="true" hidden>
+          <line class="site-header__menu-icono-linea" x1="4" y1="4" x2="20" y2="20"></line>
+          <line class="site-header__menu-icono-linea" x1="20" y1="4" x2="4" y2="20"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
         <ul class="site-nav__list etiqueta">
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--activo" href="../proyectos.html" aria-current="page">Proyectos</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="../estudio.html">Estudio</a></li>
@@ -35,43 +51,65 @@
   </header>
 
   <main class="site-main" id="contenido-principal">
-    <h1 class="sr-only">Luis Montoto</h1>
     <!-- IA -->
-    <figure class="ficha-proyecto__media">
-      <img class="ficha-proyecto__imagen" src="../assets/img/viviendas-luis-montoto.png" alt="Viviendas en Luis Montoto, Sevilla" width="1002" height="668" loading="lazy">
-      <figcaption class="ficha-proyecto__pie texto">Viviendas en Luis Montoto · Sevilla</figcaption>
-    </figure>
+    <section class="ficha" aria-labelledby="ficha-titulo">
+      <div class="ficha__navegacion">
+        <a class="ficha__volver" href="../proyectos.html"><span aria-hidden="true">←</span> Volver a proyectos</a>
+        <span class="etiqueta">Proyecto 04</span>
+      </div>
+      <h1 class="ficha__titulo" id="ficha-titulo">Viviendas en Luis Montoto</h1>
+    </section>
+
+    <section class="ficha__cuerpo" aria-label="Ficha del proyecto">
+      <div class="ficha__datos">
+        <h2 class="seccion__titulo">Ficha del proyecto</h2>
+        <div class="ficha__par">
+          <p class="etiqueta">Ubicación</p>
+          <p class="ficha__valor">Sevilla</p>
+        </div>
+        <div class="ficha__par">
+          <p class="etiqueta">Tipología</p>
+          <p class="ficha__valor">Residencial · Rehabilitación</p>
+        </div>
+      </div>
+      <figure class="ficha__media">
+        <img class="ficha-proyecto__imagen" src="../assets/img/viviendas-luis-montoto.png" alt="Viviendas en Luis Montoto, Sevilla" width="1002" height="668" loading="lazy">
+        <figcaption class="ficha-proyecto__pie texto">Viviendas en Luis Montoto · Sevilla</figcaption>
+      </figure>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <p class="site-footer__marca" aria-label="Bozzo Arquitectos">
-        <span class="site-footer__marca-linea">Bozzo</span>
-        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">Arquitectos</span>
+      <p class="site-footer__marca" aria-label="bozzo arquitectos">
+        <span class="site-footer__marca-linea">bozzo</span>
+        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">arquitectos</span>
       </p>
 
       <div class="site-footer__bottom">
-        <p class="site-footer__copy texto">&copy; 2026 Bozzo Arquitectos.<br>RediseÃ±o conceptual no oficial Â· ejercicio acadÃ©mico.</p>
+        <p class="site-footer__copy texto">&copy; 2026 bozzo arquitectos<br>Rediseño conceptual no oficial · ejercicio académico.</p>
 
-        <nav class="site-footer__nav" aria-label="NavegaciÃ³n del pie">
+        <nav class="site-footer__nav" aria-label="Navegación del pie">
           <ul class="site-footer__nav-list">
-            <li><a class="site-footer__link" href="../proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="../estudio.html">Estudio</a></li>
+            <li><a class="site-footer__link" href="../estudio.html#metodo">Método</a></li>
+            <li><a class="site-footer__link" href="../proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="../contacto.html">Contacto</a></li>
           </ul>
         </nav>
 
         <div class="site-footer__right">
           <div class="site-footer__social texto-mayus">
-            <a class="site-footer__link" href="#" aria-label="Instagram">Instagram</a>
-            <a class="site-footer__link" href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a class="site-footer__link" href="#">Facebook</a>
+            <a class="site-footer__link" href="#">Twitter</a>
+            <a class="site-footer__link" href="#">Instagram</a>
           </div>
-          <a class="site-footer__legal texto-mayus" href="#">Aviso legal</a>
-          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba</a>
+          <div class="site-footer__legal texto-mayus"><a href="#">Aviso legal</a> · <a href="#">Privacidad</a></div>
+          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba ↑</a>
         </div>
       </div>
+      <p class="site-footer__nota texto">Rediseño conceptual no oficial. © bozzo arquitectos.</p>
     </div>
   </footer>
 </body>
 </html>
-

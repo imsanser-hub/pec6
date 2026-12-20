@@ -13,13 +13,29 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <!-- IA -->
+  <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a>
+
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-header__brand" href="index.html" aria-label="Bozzo Arquitectos, inicio">
         <img class="site-header__logo" src="assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="141" height="33">
       </a>
 
-      <nav class="site-nav" aria-label="NavegaciÃ³n principal">
+      <button class="site-header__menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="site-header__menu-texto">Menú</span>
+        <svg class="site-header__menu-icono site-header__menu-icono--abrir" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="site-header__menu-icono-linea" x1="3" y1="7" x2="21" y2="7"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="12" x2="21" y2="12"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <svg class="site-header__menu-icono site-header__menu-icono--cerrar" viewBox="0 0 24 24" aria-hidden="true" hidden>
+          <line class="site-header__menu-icono-linea" x1="4" y1="4" x2="20" y2="20"></line>
+          <line class="site-header__menu-icono-linea" x1="20" y1="4" x2="4" y2="20"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
         <ul class="site-nav__list etiqueta">
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--activo" href="proyectos.html" aria-current="page">Proyectos</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="estudio.html">Estudio</a></li>
@@ -35,39 +51,28 @@
   </header>
 
   <main class="site-main" id="contenido-principal">
-    <h1 class="sr-only">Proyectos</h1>
     <!-- IA -->
+    <section class="pagina-cabecera" aria-labelledby="proyectos-titulo">
+      <div class="pagina-cabecera__fila texto">
+        <span class="etiqueta">(04) Proyectos</span>
+        <span class="pagina-cabecera__dato">10 obras</span>
+      </div>
+      <h1 class="pagina-cabecera__titulo" id="proyectos-titulo">PROYECTOS</h1>
+      <p class="pagina-cabecera__entradilla texto">Obra seleccionada: equipamiento, educación y vivienda en Granada, Jaén, Sevilla, Cádiz y Ciudad Real.</p>
+    </section>
+
+    <!-- IA -->
+    <div class="filtros" role="group" aria-label="Filtros de proyectos">
+      <button class="filtro" type="button" data-filtro="todos" aria-pressed="true">Todos (10)</button>
+      <button class="filtro" type="button" data-filtro="educativo" aria-pressed="false">Educativo (3)</button>
+      <button class="filtro" type="button" data-filtro="residencial" aria-pressed="false">Residencial (3)</button>
+      <button class="filtro" type="button" data-filtro="equipamiento" aria-pressed="false">Equipamiento (3)</button>
+      <button class="filtro" type="button" data-filtro="institucional" aria-pressed="false">Institucional (1)</button>
+    </div>
+
     <section class="proyectos-rejilla" aria-label="Listado de proyectos">
       <ul class="proyectos-rejilla__lista">
-        <li class="proyectos-rejilla__item">
-          <article class="proyecto-card">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
-              <figure class="proyecto-card__media">
-                <img class="imagen-proyecto imagen-proyecto--02" src="assets/img/32-viviendas-puerto-real.png" alt="32 viviendas en Puerto Real" width="480" height="480" loading="lazy">
-              </figure>
-              <div class="proyecto-card__info">
-                <p class="proyecto-card__numero etiqueta">02</p>
-                <h2 class="proyecto-card__nombre">32 viviendas en Puerto Real</h2>
-                <p class="proyecto-card__meta texto">Cádiz · Residencial</p>
-              </div>
-            </a>
-          </article>
-        </li>
-        <li class="proyectos-rejilla__item">
-          <article class="proyecto-card">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
-              <figure class="proyecto-card__media">
-                <img class="imagen-proyecto imagen-proyecto--03" src="assets/img/centro-civico-puerto-real.png" alt="Centro Cívico en Puerto Real" width="480" height="438" loading="lazy">
-              </figure>
-              <div class="proyecto-card__info">
-                <p class="proyecto-card__numero etiqueta">03</p>
-                <h2 class="proyecto-card__nombre">Centro Cívico en Puerto Real</h2>
-                <p class="proyecto-card__meta texto">Cádiz · Equipamiento</p>
-              </div>
-            </a>
-          </article>
-        </li>
-        <li class="proyectos-rejilla__item proyectos-rejilla__item--ancha">
+        <li class="proyectos-rejilla__item proyectos-rejilla__item--ancha" data-tipo="residencial">
           <article class="proyecto-card">
             <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
               <figure class="proyecto-card__media">
@@ -81,9 +86,37 @@
             </a>
           </article>
         </li>
-        <li class="proyectos-rejilla__item">
+        <li class="proyectos-rejilla__item" data-tipo="residencial">
+          <article class="proyecto-card">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
+              <figure class="proyecto-card__media">
+                <img class="imagen-proyecto imagen-proyecto--02" src="assets/img/32-viviendas-puerto-real.png" alt="32 viviendas en Puerto Real" width="480" height="480" loading="lazy">
+              </figure>
+              <div class="proyecto-card__info">
+                <p class="proyecto-card__numero etiqueta">02</p>
+                <h2 class="proyecto-card__nombre">32 viviendas en Puerto Real</h2>
+                <p class="proyecto-card__meta texto">Cádiz · Residencial</p>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li class="proyectos-rejilla__item proyectos-rejilla__item--desplazado" data-tipo="equipamiento">
+          <article class="proyecto-card">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
+              <figure class="proyecto-card__media">
+                <img class="imagen-proyecto imagen-proyecto--03" src="assets/img/centro-civico-puerto-real.png" alt="Centro Cívico en Puerto Real" width="480" height="438" loading="lazy">
+              </figure>
+              <div class="proyecto-card__info">
+                <p class="proyecto-card__numero etiqueta">03</p>
+                <h2 class="proyecto-card__nombre">Centro Cívico en Puerto Real</h2>
+                <p class="proyecto-card__meta texto">Cádiz · Equipamiento</p>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li class="proyectos-rejilla__item proyectos-rejilla__item--desplazado" data-tipo="equipamiento">
           <article class="proyecto-card proyecto-card--solo-texto">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
               <div class="proyecto-card__info proyecto-card__info--solo-texto">
                 <p class="proyecto-card__numero etiqueta">01</p>
                 <h2 class="proyecto-card__nombre proyecto-card__nombre--grande">112 Granada</h2>
@@ -92,9 +125,20 @@
             </a>
           </article>
         </li>
-        <li class="proyectos-rejilla__item">
+        <li class="proyectos-rejilla__item" data-tipo="educativo">
+          <article class="proyecto-card proyecto-card--solo-texto">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
+              <div class="proyecto-card__info proyecto-card__info--solo-texto">
+                <p class="proyecto-card__numero etiqueta">05</p>
+                <h2 class="proyecto-card__nombre proyecto-card__nombre--grande">Rampa en el Colegio Aljarafe</h2>
+                <p class="proyecto-card__meta texto">Sevilla · Educativo</p>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li class="proyectos-rejilla__item" data-tipo="equipamiento">
           <article class="proyecto-card">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
               <figure class="proyecto-card__media">
                 <img class="imagen-proyecto imagen-proyecto--06" src="assets/img/112-jaen.png" alt="112 Jaén" width="480" height="453" loading="lazy">
               </figure>
@@ -106,20 +150,9 @@
             </a>
           </article>
         </li>
-        <li class="proyectos-rejilla__item">
-          <article class="proyecto-card proyecto-card--solo-texto">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
-              <div class="proyecto-card__info proyecto-card__info--solo-texto">
-                <p class="proyecto-card__numero etiqueta">05</p>
-                <h2 class="proyecto-card__nombre proyecto-card__nombre--grande">Rampa en el Colegio Aljarafe</h2>
-                <p class="proyecto-card__meta texto">Sevilla · Educativo</p>
-              </div>
-            </a>
-          </article>
-        </li>
-        <li class="proyectos-rejilla__item">
+        <li class="proyectos-rejilla__item" data-tipo="educativo">
           <article class="proyecto-card">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
               <figure class="proyecto-card__media">
                 <img class="imagen-proyecto imagen-proyecto--07" src="assets/img/ies-la-solana.png" alt="I.E.S. La Solana" width="480" height="453" loading="lazy">
               </figure>
@@ -131,9 +164,20 @@
             </a>
           </article>
         </li>
-        <li class="proyectos-rejilla__item">
+        <li class="proyectos-rejilla__item proyectos-rejilla__item--desplazado" data-tipo="institucional">
+          <article class="proyecto-card proyecto-card--solo-texto">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
+              <div class="proyecto-card__info proyecto-card__info--solo-texto">
+                <p class="proyecto-card__numero etiqueta">08</p>
+                <h2 class="proyecto-card__nombre proyecto-card__nombre--grande">Instituto de Medicina Legal</h2>
+                <p class="proyecto-card__meta texto">Granada · Institucional</p>
+              </div>
+            </a>
+          </article>
+        </li>
+        <li class="proyectos-rejilla__item" data-tipo="educativo">
           <article class="proyecto-card">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
               <figure class="proyecto-card__media">
                 <img class="imagen-proyecto imagen-proyecto--09" src="assets/img/ies-campo-de-criptana.png" alt="I.E.S. Campo de Criptana" width="480" height="473" loading="lazy">
               </figure>
@@ -145,20 +189,9 @@
             </a>
           </article>
         </li>
-        <li class="proyectos-rejilla__item">
-          <article class="proyecto-card proyecto-card--solo-texto">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
-              <div class="proyecto-card__info proyecto-card__info--solo-texto">
-                <p class="proyecto-card__numero etiqueta">08</p>
-                <h2 class="proyecto-card__nombre proyecto-card__nombre--grande">Instituto de Medicina Legal</h2>
-                <p class="proyecto-card__meta texto">Granada · Institucional</p>
-              </div>
-            </a>
-          </article>
-        </li>
-        <li class="proyectos-rejilla__item">
+        <li class="proyectos-rejilla__item proyectos-rejilla__item--desplazado" data-tipo="residencial">
           <article class="proyecto-card">
-            <a class="proyecto-card__enlace" href="proyectos/luis-montoto.html">
+            <a class="proyecto-card__enlace" href="proyectos.html#indice">
               <figure class="proyecto-card__media">
                 <img class="imagen-proyecto imagen-proyecto--10" src="assets/img/20-20-viviendas-camas.png" alt="20+20 viviendas en Camas" width="480" height="372" loading="lazy">
               </figure>
@@ -183,33 +216,117 @@
       </div>
     </section>
 
+    <!-- IA -->
+    <section class="indice" id="indice" aria-labelledby="indice-titulo">
+      <div class="indice__cabecera">
+        <p class="etiqueta">(05) Índice</p>
+        <h2 class="seccion__titulo indice__titulo" id="indice-titulo">Todos los proyectos</h2>
+      </div>
+      <ul class="indice__lista">
+        <li class="indice__fila" data-tipo="equipamiento">
+          <span class="etiqueta indice__numero">01</span>
+          <span class="indice__nombre">112 Granada</span>
+          <span class="texto">Granada</span>
+          <span class="texto indice__fila-tipo">Equipamiento</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="residencial">
+          <span class="etiqueta indice__numero">02</span>
+          <span class="indice__nombre">32 viviendas en Puerto Real</span>
+          <span class="texto">Puerto Real, Cádiz</span>
+          <span class="texto indice__fila-tipo">Residencial</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="equipamiento">
+          <span class="etiqueta indice__numero">03</span>
+          <span class="indice__nombre">Centro Cívico en Puerto Real</span>
+          <span class="texto">Puerto Real, Cádiz</span>
+          <span class="texto indice__fila-tipo">Equipamiento</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="residencial">
+          <span class="etiqueta indice__numero">04</span>
+          <span class="indice__nombre">Viviendas en Luis Montoto</span>
+          <span class="texto">Sevilla</span>
+          <span class="texto indice__fila-tipo">Residencial · Rehabilitación</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="educativo">
+          <span class="etiqueta indice__numero">05</span>
+          <span class="indice__nombre">Rampa en el Colegio Aljarafe</span>
+          <span class="texto">Sevilla</span>
+          <span class="texto indice__fila-tipo">Educativo</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="equipamiento">
+          <span class="etiqueta indice__numero">06</span>
+          <span class="indice__nombre">112 Jaén</span>
+          <span class="texto">Jaén</span>
+          <span class="texto indice__fila-tipo">Equipamiento</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="educativo">
+          <span class="etiqueta indice__numero">07</span>
+          <span class="indice__nombre">I.E.S. La Solana</span>
+          <span class="texto">Ciudad Real</span>
+          <span class="texto indice__fila-tipo">Educativo</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="institucional">
+          <span class="etiqueta indice__numero">08</span>
+          <span class="indice__nombre">Instituto de Medicina Legal</span>
+          <span class="texto">Granada</span>
+          <span class="texto indice__fila-tipo">Institucional</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="educativo">
+          <span class="etiqueta indice__numero">09</span>
+          <span class="indice__nombre">I.E.S. Campo de Criptana</span>
+          <span class="texto">Ciudad Real</span>
+          <span class="texto indice__fila-tipo">Educativo</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+        <li class="indice__fila" data-tipo="residencial">
+          <span class="etiqueta indice__numero">10</span>
+          <span class="indice__nombre">20+20 viviendas en Camas</span>
+          <span class="texto">Camas, Sevilla</span>
+          <span class="texto indice__fila-tipo">Residencial</span>
+          <span class="indice__flecha" aria-hidden="true">→</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <p class="site-footer__marca" aria-label="Bozzo Arquitectos">
-        <span class="site-footer__marca-linea">Bozzo</span>
-        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">Arquitectos</span>
+      <p class="site-footer__marca" aria-label="bozzo arquitectos">
+        <span class="site-footer__marca-linea">bozzo</span>
+        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">arquitectos</span>
       </p>
 
       <div class="site-footer__bottom">
-        <p class="site-footer__copy texto">&copy; 2026 Bozzo Arquitectos.<br>RediseÃ±o conceptual no oficial Â· ejercicio acadÃ©mico.</p>
+        <p class="site-footer__copy texto">&copy; 2026 bozzo arquitectos<br>Rediseño conceptual no oficial · ejercicio académico.</p>
 
-        <nav class="site-footer__nav" aria-label="NavegaciÃ³n del pie">
+        <nav class="site-footer__nav" aria-label="Navegación del pie">
           <ul class="site-footer__nav-list">
-            <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="estudio.html">Estudio</a></li>
+            <li><a class="site-footer__link" href="estudio.html#metodo">Método</a></li>
+            <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
           </ul>
         </nav>
 
         <div class="site-footer__right">
           <div class="site-footer__social texto-mayus">
-            <a class="site-footer__link" href="#" aria-label="Instagram">Instagram</a>
-            <a class="site-footer__link" href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a class="site-footer__link" href="#">Facebook</a>
+            <a class="site-footer__link" href="#">Twitter</a>
+            <a class="site-footer__link" href="#">Instagram</a>
           </div>
-          <a class="site-footer__legal texto-mayus" href="#">Aviso legal</a>
-          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba</a>
+          <div class="site-footer__legal texto-mayus"><a href="#">Aviso legal</a> · <a href="#">Privacidad</a></div>
+          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba ↑</a>
         </div>
       </div>
+      <p class="site-footer__nota texto">Rediseño conceptual no oficial. © bozzo arquitectos.</p>
     </div>
   </footer>
 </body>
