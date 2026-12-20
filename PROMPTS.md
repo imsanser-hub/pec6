@@ -134,20 +134,12 @@ https://fonts.googleapis.com/css2?family=Inter:wght@200;300&family=Montserrat:wg
 Después aplica el resto de mi prompt de tipografía (estilos Body, Body mayúsculas y Label).
 
 <!-- medidas de imagenes -->
-Arregla las imágenes de todas las páginas con @referencias/medidas-diseno.md. No cambies textos.
+Arregla las imágenes de todas las páginas con @referencias/medidas-diseno.md. No cambies textos. Todas las fotos están en assets/img/ en .png (desde proyectos/ la ruta es ../assets/img/).
 
-1. Cambia las rutas .png por .jpg en todas las fotos (el logo sigue igual).
-2. Cada etiqueta img lleva width y height con las medidas del hueco en Figma, alt descriptivo y loading="lazy" (menos la foto del hero, que lleva fetchpriority="high").
-3. Cada imagen: width 100%, height auto, display block, object-fit cover y aspect-ratio con el tamaño exacto de su hueco:
-- Home hero, ies-la-solana.jpg: 1312 / 596
-- Home tarjeta 02, 32-viviendas-puerto-real.jpg: 802 / 472
-- Home tarjeta 03, centro-civico-puerto-real.jpg: 480 / 348 (bajada 124px respecto a la 02)
-- Proyectos: 02 → 480/480 · 03 → 480/438 · 04 viviendas-luis-montoto → 960/470 · 06 112-jaen → 480/453 · 07 ies-la-solana → 480/453 · 09 ies-campo-de-criptana → 480/473 · 10 20-20-viviendas-camas → 480/372 · foto final "Obras seleccionadas" → 960/367
-- Estudio: 112-granada → 898/560 y ies-campo-de-criptana → 438/560, en fila con gap 24px
-- Ficha luis-montoto: viviendas-luis-montoto → 1002/668 (ruta ../assets/img/)
-4. Si una imagen no existe en assets/img, deja un hueco gris (#ecebe7) con el mismo aspect-ratio y dímelo.
-5. Logo: altura 33px y width auto (no lo estires a 150×40).
-6. En móvil (≤768px) todas las fotos a ancho completo y sin desplazamientos.
-Marca lo nuevo con /* IA */ y dime qué archivos cambiaste.
+1. Cada etiqueta img lleva width y height con las medidas de su hueco, alt descriptivo y loading="lazy" (menos la del hero, que lleva fetchpriority="high").
+2. Cada foto: width 100%, height auto, display block, object-fit cover y este aspect-ratio:
 
-<!--  -->
+HOME (index.html)
+- Hero: home-1.png (alt "I.E.S. La Solana") → 1312 / 596
+- Tarjeta 02: home-2.png (alt "32 viviendas en Puerto Real") → 802 / 472
+- Tarjeta 03: home-3.png (alt "Centro Cívico en Puerto Real") → 480 / 348, bajada 124px respecto a la 02
