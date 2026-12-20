@@ -1399,6 +1399,10 @@ address {
   }
 
   /* IA + CORREGIDO */
+  .proyectos-rejilla__lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .proyectos-rejilla__item {
     grid-column: auto;
     grid-row: auto;
@@ -1409,6 +1413,23 @@ address {
 @media (max-width: 768px) {
   .site-header__menu-boton {
     display: inline-flex;
+  }
+
+  /* IA + CORREGIDO */
+  .proyectos-rejilla__lista {
+    grid-template-columns: 1fr;
+  }
+
+  .proyectos-rejilla__item {
+    grid-column: auto;
+    grid-row: auto;
+    margin-top: 0;
+  }
+
+  .plano__texto {
+    left: calc(50% + 18px);
+    width: 140px;
+    max-width: calc(50% - 28px);
   }
 
   .pagina-cabecera {

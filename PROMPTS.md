@@ -153,3 +153,27 @@ Rehaz index.html para que sea exactamente como @referencias/home-nueva.md. Sigue
 - Escribe el JS del menú y del carrusel en js/main.js, sin librerías y sin onclick: addEventListener, querySelector dentro de cada bloque, comentarios // MENU y // CARRUSEL.
 - Responsive con los puntos de corte del archivo (640, 768 y 1024 px).
 - Marca el código nuevo con /* IA */ y, al terminar, dime qué archivos cambiaste y si falta alguna imagen.
+
+<!-- Proyectos.html -->
+En proyectos.html añade filtros con JavaScript en js/main.js (sin librerías, sin onclick):
+- Los botones de filtro son button con data-filtro="todos|educativo|residencial|equipamiento|institucional" y aria-pressed.
+- Cada obra de la rejilla y cada fila del índice lleva data-tipo con su tipología (02, 04 y 10 residencial; 01, 03 y 06 equipamiento; 05, 07 y 09 educativo; 08 institucional).
+- Al pulsar un filtro: oculta con la clase .oculto las obras que no coinciden, marca aria-pressed="true" solo en el botón activo y quita el escalonado (margin-top) mientras haya un filtro distinto de "todos".
+- Sección // FILTROS, comprueba que existen antes de usarlos. Marca // IA.
+Después, en index.html cambia los enlaces a proyectos/112-granada.html y proyectos/ies-la-solana.html por proyectos.html.
+
+<!-- prompt -->
+Completa proyectos.html con @referencias/textos-diseno.md (sección "3. Proyectos") y @referencias/medidas-diseno.md (secciones "3. Título de página" y "7. Proyectos"). No toques la rejilla que ya existe salvo lo que se indica.
+
+1. Antes de la rejilla, el título de página: fila "(04) Proyectos" / "10 obras", h1 visible "PROYECTOS" (quita el h1 sr-only) y la entradilla.
+2. Entre el título y la rejilla, la fila de filtros: 5 button type="button" con data-filtro="todos|educativo|residencial|equipamiento|institucional" y aria-pressed ("true" solo en Todos). Textos: Todos (10), Educativo (3), Residencial (3), Equipamiento (3), Institucional (1).
+3. Añade a cada li de la rejilla data-tipo: 02, 04 y 10 residencial; 01, 03 y 06 equipamiento; 05, 07 y 09 educativo; 08 institucional.
+4. Al final de la rejilla, la foto "Obras seleccionadas" (assets/img/instituto-medicina-legal.png) con el contador "Proyectos seleccionados" y "10" grande.
+5. Después, la sección "(05) Índice — Todos los proyectos" con las 10 filas (número, nombre, ciudad, tipología, →). Cada fila también con su data-tipo.
+6. El enlace de cada obra solo lleva a proyectos/luis-montoto.html en la 04; las demás, a proyectos.html#indice por ahora.
+Marca lo nuevo con <!-- IA --> y /* IA */.
+
+Arregla 3 cosas, marca /* IA + CORREGIDO */:
+1. index.html usa css/home.css y la cabecera (.site-header y todas sus clases: __inner, __brand, __logo, site-nav, site-nav__link, site-header__cta…) no tiene estilos ahí. Copia a css/home.css TODAS las reglas de esas clases que hay en css/styles.css, incluidas las de sus media queries, para que se vea igual que en proyectos.html.
+2. En index.html, la sección "El estudio" no tiene margen lateral: métela dentro del mismo contenedor que "Espacios en detalle" (mismo max-width y padding lateral).
+3. En css/styles.css, dentro de las media queries de tablet (max-width 1024px) y móvil (max-width 768px), pon en TODOS los .proyectos-rejilla__item: grid-column: auto; grid-row: auto; margin-top: 0. Comprueba que a 390px de ancho nada se sale de la pantalla.
