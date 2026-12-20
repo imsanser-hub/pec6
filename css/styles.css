@@ -754,59 +754,11 @@ address {
 .site-footer--home { min-height: 103px; padding-top: 24px; padding-bottom: 0; }
 .site-footer--home .site-footer__bottom { margin-top: 0; }
 
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: 0.01ms; animation-iteration-count: 1; transition-duration: 0.01ms; }
-}
 
-/* Tablet */
-@media (max-width: 1024px) {
-  .site-header__inner { padding: 0 24px; }
-  .home-hero, .home-projects, .home-about__inner, .site-footer { padding-left: 24px; padding-right: 24px; }
-  .destacados__inner { padding-left: 24px; padding-right: 24px; }
-  .proyectos-rejilla__cierre { grid-template-columns: 1fr; gap: 24px; padding-left: 24px; padding-right: 24px; }
-  .home-hero__top { flex-direction: column; align-items: flex-start; gap: 16px; min-height: auto; padding-top: 40px; padding-bottom: 24px; }
-  .home-hero__subtitle { width: auto; max-width: 520px; padding-top: 0; }
-  .home-projects__grid { grid-template-columns: 1fr; gap: 40px; }
-  .project-card--offset-up { margin-top: 0; }
-  .home-about__inner { grid-template-columns: 1fr; gap: 32px; padding-top: 80px; min-height: auto; }
-  .site-footer { padding-top: 40px; }
-  .site-footer__bottom { flex-wrap: wrap; align-items: flex-start; }
-}
 
-/* Móvil */
-@media (max-width: 768px) {
-  .site-header__inner { height: auto; min-height: 72px; padding: 16px 24px; gap: 16px; grid-template-columns: auto auto; justify-content: space-between; }
-  .site-nav { order: 3; grid-column: 1 / -1; justify-self: start; width: 100%; padding-top: 12px; border-top: 1px solid #cfcfca; }
-  .site-nav__list { gap: 20px; flex-wrap: wrap; }
-  .site-header__cta { justify-self: end; }
-  .home-hero { min-height: auto; }
-  .home-hero__title { font-size: clamp(56px, 14vw, 103px); }
-  .home-hero__subtitle { font-size: 20px; }
-  .home-projects { padding-top: 64px; min-height: auto; }
-  .home-projects__header { flex-direction: column; align-items: flex-start; min-height: auto; }
-  .home-projects__title { font-size: 36px; }
-  .home-about__text { font-size: 20px; }
-  .home-about__inner { padding-top: 64px; padding-bottom: 64px; }
-  .project-card__info { flex-direction: column; gap: 8px; }
-  .project-card__meta { text-align: left; padding-top: 0; }
-  .destacados__inner { padding-top: 72px; padding-bottom: 72px; }
-  .estudio-fotos { padding-left: 24px; padding-right: 24px; }
-  .ficha-proyecto__media { padding-left: 24px; padding-right: 24px; }
-  .destacados__lista { flex-direction: column; gap: 24px; }
-  .proyecto-card__info { padding-right: 24px; padding-left: 24px; }
-  .proyecto-card__info--solo-texto { padding: 24px; }
-  .estudio-fotos { flex-direction: column; gap: 24px; }
-  .estudio-fotos__item--granada,
-  .estudio-fotos__item--criptana { flex: 1 1 auto; width: 100%; }
-  .ficha-proyecto__imagen { width: 100%; max-width: 100%; }
-  .site-footer { min-height: auto; padding-top: 32px; padding-bottom: 24px; }
-  .site-footer__marca { font-size: 56px; line-height: 1; }
-  .site-footer__marca-linea--derecha { margin-left: 0.15em; }
-  .site-footer__bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .site-footer__nav-list, .site-footer__social { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .site-footer--home { min-height: auto; }
-}
+
+
+
 
 /* IA - Páginas interiores */
 .saltar-contenido {
@@ -1359,7 +1311,45 @@ address {
   color: var(--color-gris);
 }
 
+
+
+
+
+/* IA */
+.oculto {
+  display: none;
+}
+
+/* IA */
+.js-aparecer .aparecer {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.js-aparecer .aparecer--visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms; animation-iteration-count: 1; transition-duration: 0.01ms; }
+}
+
 @media (max-width: 1024px) {
+  .site-header__inner { padding: 0 24px; }
+  .home-hero, .home-projects, .home-about__inner, .site-footer { padding-left: 24px; padding-right: 24px; }
+  .destacados__inner { padding-left: 24px; padding-right: 24px; }
+  .proyectos-rejilla__cierre { grid-template-columns: 1fr; gap: 24px; padding-left: 24px; padding-right: 24px; }
+  .home-hero__top { flex-direction: column; align-items: flex-start; gap: 16px; min-height: auto; padding-top: 40px; padding-bottom: 24px; }
+  .home-hero__subtitle { width: auto; max-width: 520px; padding-top: 0; }
+  .home-projects__grid { grid-template-columns: 1fr; gap: 40px; }
+  .project-card--offset-up { margin-top: 0; }
+  .home-about__inner { grid-template-columns: 1fr; gap: 32px; padding-top: 80px; min-height: auto; }
+  .site-footer { padding-top: 40px; }
+  .site-footer__bottom { flex-wrap: wrap; align-items: flex-start; }
+
   .pagina-cabecera,
   .filtros,
   .seccion,
@@ -1411,6 +1401,37 @@ address {
 }
 
 @media (max-width: 768px) {
+  .site-header__inner { height: auto; min-height: 72px; padding: 16px 24px; gap: 16px; grid-template-columns: auto auto; justify-content: space-between; }
+  .site-nav { order: 3; grid-column: 1 / -1; justify-self: start; width: 100%; padding-top: 12px; border-top: 1px solid #cfcfca; }
+  .site-nav__list { gap: 20px; flex-wrap: wrap; }
+  .site-header__cta { justify-self: end; }
+  .home-hero { min-height: auto; }
+  .home-hero__title { font-size: clamp(56px, 14vw, 103px); }
+  .home-hero__subtitle { font-size: 20px; }
+  .home-projects { padding-top: 64px; min-height: auto; }
+  .home-projects__header { flex-direction: column; align-items: flex-start; min-height: auto; }
+  .home-projects__title { font-size: 36px; }
+  .home-about__text { font-size: 20px; }
+  .home-about__inner { padding-top: 64px; padding-bottom: 64px; }
+  .project-card__info { flex-direction: column; gap: 8px; }
+  .project-card__meta { text-align: left; padding-top: 0; }
+  .destacados__inner { padding-top: 72px; padding-bottom: 72px; }
+  .estudio-fotos { padding-left: 24px; padding-right: 24px; }
+  .ficha-proyecto__media { padding-left: 24px; padding-right: 24px; }
+  .destacados__lista { flex-direction: column; gap: 24px; }
+  .proyecto-card__info { padding-right: 24px; padding-left: 24px; }
+  .proyecto-card__info--solo-texto { padding: 24px; }
+  .estudio-fotos { flex-direction: column; gap: 24px; }
+  .estudio-fotos__item--granada,
+  .estudio-fotos__item--criptana { flex: 1 1 auto; width: 100%; }
+  .ficha-proyecto__imagen { width: 100%; max-width: 100%; }
+  .site-footer { min-height: auto; padding-top: 32px; padding-bottom: 24px; }
+  .site-footer__marca { font-size: 56px; line-height: 1; }
+  .site-footer__marca-linea--derecha { margin-left: 0.15em; }
+  .site-footer__bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .site-footer__nav-list, .site-footer__social { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .site-footer--home { min-height: auto; }
+
   .site-header__menu-boton {
     display: inline-flex;
   }
@@ -1513,9 +1534,4 @@ address {
   .ficha__titulo {
     font-size: clamp(40px, 11vw, 72px);
   }
-}
-
-/* IA */
-.oculto {
-  display: none;
 }
