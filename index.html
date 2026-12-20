@@ -8,156 +8,200 @@
   <!-- IA -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__brand" href="index.html" aria-label="Bozzo Arquitectos, inicio">
-        <img class="site-header__logo" src="assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="141" height="33">
+  <a class="saltar-contenido" href="#portada">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__inner contenedor">
+      <a class="cabecera__logo-enlace" href="index.html" aria-label="Bozzo Arquitectos, inicio">
+        <img class="cabecera__logo" src="assets/img/home/bozzo-logo.png" alt="Bozzo Arquitectos" width="199" height="33">
       </a>
 
-      <nav class="site-nav" aria-label="Navegación principal">
-        <ul class="site-nav__list etiqueta">
-          <li class="site-nav__item"><a class="site-nav__link" href="proyectos.html">Proyectos</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="estudio.html">Estudio</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="contacto.html">Contacto</a></li>
+      <button class="cabecera__menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="cabecera__menu-texto">Menú</span>
+        <svg class="cabecera__menu-icono cabecera__menu-icono--abrir" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="cabecera__menu-icono-linea" x1="3" y1="7" x2="21" y2="7"></line>
+          <line class="cabecera__menu-icono-linea" x1="3" y1="12" x2="21" y2="12"></line>
+          <line class="cabecera__menu-icono-linea" x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <svg class="cabecera__menu-icono cabecera__menu-icono--cerrar" viewBox="0 0 24 24" aria-hidden="true" hidden>
+          <line class="cabecera__menu-icono-linea" x1="4" y1="4" x2="20" y2="20"></line>
+          <line class="cabecera__menu-icono-linea" x1="20" y1="4" x2="4" y2="20"></line>
+        </svg>
+      </button>
+
+      <nav class="cabecera__menu" id="menu-principal" aria-label="Navegación principal" hidden>
+        <ul class="cabecera__menu-lista">
+          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="index.html">Inicio</a></li>
+          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="estudio.html">Estudio</a></li>
+          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="proyectos.html">Proyectos</a></li>
+          <li class="cabecera__menu-item"><a class="cabecera__menu-enlace" href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
-
-      <a class="site-header__cta etiqueta" href="contacto.html">
-        <span class="site-header__cta-text">Contactar</span>
-        <span class="site-header__cta-arrow" aria-hidden="true">&nearr;</span>
-      </a>
     </div>
   </header>
 
-  <main class="site-main" id="contenido-principal">
-    <section class="home-hero" aria-labelledby="home-hero-title">
-      <div class="home-hero__top">
-        <h1 class="home-hero__title" id="home-hero-title">
-          <span class="home-hero__title-line">bozzo</span>
-          <span class="home-hero__title-line home-hero__title-line--gris">arquitectos</span>
-        </h1>
-        <p class="home-hero__subtitle">Arquitectura e ingeniería con un enfoque integral</p>
-      </div>
-      <figure class="home-hero__media">
-        <img class="home-hero__image" src="assets/img/ies-la-solana.png" alt="I.E.S. La Solana" width="1312" height="596" fetchpriority="high">
-      </figure>
-    </section>
+  <main class="contenido-principal">
+    <section class="portada" id="portada" aria-label="Portada">
+      <h1 class="visually-hidden">Arquitectura en diálogo con el paisaje</h1>
 
-    <section class="home-projects" aria-labelledby="home-projects-title">
-      <div class="home-projects__header">
-        <h2 class="home-projects__title" id="home-projects-title">Obra seleccionada</h2>
-      </div>
+      <div class="carrusel">
+        <div class="carrusel__marco">
+          <figure class="carrusel__diapositiva" data-carrusel-diapositiva data-titulo="Centro de Emergencias 112" data-lugar="Granada">
+            <img class="carrusel__imagen" src="assets/img/home/portada-112-granada.webp" alt="Cubierta ajardinada y patio del Centro de Emergencias 112 de Granada" width="1680" height="960" fetchpriority="high">
+          </figure>
+          <figure class="carrusel__diapositiva" data-carrusel-diapositiva data-titulo="I.E.S. Campo de Criptana" data-lugar="Ciudad Real" hidden>
+            <img class="carrusel__imagen" src="assets/img/home/campo-de-criptana.webp" alt="Fachada horizontal de hormigón y rampa de acceso" width="1680" height="960" loading="lazy">
+          </figure>
+          <figure class="carrusel__diapositiva" data-carrusel-diapositiva data-titulo="Rampa en el Colegio Aljarafe" data-lugar="Sevilla" hidden>
+            <img class="carrusel__imagen" src="assets/img/home/colegio-aljarafe.webp" alt="Pasarela exterior del colegio entre árboles" width="1680" height="960" loading="lazy">
+          </figure>
+          <figure class="carrusel__diapositiva" data-carrusel-diapositiva data-titulo="Centro de Emergencias 112" data-lugar="Jaén" hidden>
+            <img class="carrusel__imagen" src="assets/img/home/112-jaen.webp" alt="Detalle de la fachada del centro de emergencias" width="1680" height="960" loading="lazy">
+          </figure>
+        </div>
 
-      <div class="home-projects__grid">
-        <article class="project-card project-card--offset-down">
-          <a class="project-card__link" href="proyectos.html">
-            <figure class="project-card__media">
-              <img class="project-card__image" src="assets/img/32-viviendas-puerto-real.png" alt="32 viviendas en Puerto Real" width="802" height="472" loading="lazy">
-            </figure>
-            <div class="project-card__info">
-              <p class="project-card__name"><span class="project-card__number">02</span> 32 viviendas en Puerto Real</p>
-              <p class="project-card__meta texto">Cádiz · Residencial</p>
-            </div>
-          </a>
-        </article>
+        <div class="carrusel__barra">
+          <div class="carrusel__info">
+            <a class="carrusel__proyecto" href="proyectos.html">
+              <span class="carrusel__proyecto-titulo" data-carrusel-titulo>Centro de Emergencias 112</span>
+              <span class="carrusel__proyecto-lugar" data-carrusel-lugar> · Granada</span>
+            </a>
+          </div>
 
-        <article class="project-card project-card--offset-up">
-          <a class="project-card__link" href="proyectos.html">
-            <figure class="project-card__media">
-              <img class="project-card__image" src="assets/img/centro-civico-puerto-real.png" alt="Centro Cívico en Puerto Real" width="480" height="348" loading="lazy">
-            </figure>
-            <div class="project-card__info">
-              <p class="project-card__name"><span class="project-card__number">03</span> Centro Cívico en Puerto Real</p>
-              <p class="project-card__meta texto">Cádiz · Equipamiento</p>
-            </div>
-          </a>
-        </article>
-      </div>
+          <div class="carrusel__controles">
+            <button class="carrusel__boton" type="button" data-carrusel-anterior>Anterior</button>
+            <button class="carrusel__boton" type="button" data-carrusel-siguiente>Siguiente</button>
+            <a class="carrusel__enlace" href="proyectos.html">Ver proyectos</a>
+          </div>
+        </div>
 
-      <div class="home-projects__footer">
-        <a class="button-link etiqueta" href="proyectos.html">
-          <span class="button-link__text">Ver todos los proyectos</span>
-          <span class="button-link__arrow" aria-hidden="true">&nearr;</span>
-        </a>
+        <p class="visually-hidden" aria-live="polite" data-carrusel-aviso>Centro de Emergencias 112, Granada</p>
       </div>
     </section>
 
-    <section class="home-about" aria-labelledby="home-about-title">
-      <div class="home-about__inner">
-        <p class="home-about__eyebrow etiqueta">Quiénes somos</p>
-        <div class="home-about__content">
-          <h2 class="home-about__title sr-only" id="home-about-title">Quiénes somos</h2>
-          <p class="home-about__text">bozzo arquitectos es una empresa con sede en Sevilla, España, y vocación internacional. Dedicada a la prestación de servicios de arquitectura e ingeniería, dentro de un enfoque integral, comprometida con la calidad, el cumplimiento y la eficiencia en la realización de cada una de sus actividades. Con más de 20 años de experiencia, hemos concebido proyectos innovadores, contemporáneos y funcionales.</p>
-          <a class="button-link etiqueta" href="estudio.html">
-            <span class="button-link__text">Ver estudio</span>
-            <span class="button-link__arrow" aria-hidden="true">&rarr;</span>
-          </a>
+    <section class="estudio contenedor" aria-labelledby="estudio-titulo">
+      <div class="estudio__grid">
+        <div class="estudio__intro">
+          <p class="etiqueta estudio__etiqueta">El estudio</p>
+          <h2 class="estudio__titulo" id="estudio-titulo">Arquitectura<br>desde Sevilla.</h2>
+        </div>
+        <div class="estudio__texto-bloque">
+          <p class="estudio__texto-grande">Diseñamos espacios contemporáneos y funcionales, desde el proyecto hasta la obra.</p>
+          <p class="estudio__texto">Somos un estudio de arquitectura e ingeniería con vocación internacional. Reunimos a profesionales de distintas disciplinas para abordar cada proyecto con una visión integral.</p>
+          <a class="enlace estudio__enlace" href="estudio.html">Conocer el estudio</a>
         </div>
       </div>
     </section>
 
-    <!-- IA -->
-    <section class="destacados" aria-labelledby="destacados-title">
-      <div class="destacados__inner">
-        <h2 class="destacados__title" id="destacados-title">Proyectos destacados</h2>
-        <div class="destacados__listado">
-          <span class="destacados__linea" aria-hidden="true"></span>
-          <ul class="destacados__lista">
-            <li class="destacados__item">
-              <a class="destacados__enlace" href="proyectos/112-granada.html">
-                <h3 class="destacados__nombre">112 Granada</h3>
-                <p class="destacados__texto texto">Granada / Equipamiento</p>
-              </a>
-            </li>
-            <li class="destacados__item">
-              <a class="destacados__enlace" href="proyectos/luis-montoto.html">
-                <h3 class="destacados__nombre">Viviendas en Luis Montoto</h3>
-                <p class="destacados__texto texto">Sevilla / Residencial · Rehabilitación</p>
-              </a>
-            </li>
-            <li class="destacados__item">
-              <a class="destacados__enlace" href="proyectos/ies-la-solana.html">
-                <h3 class="destacados__nombre">I.E.S. La Solana</h3>
-                <p class="destacados__texto texto">Ciudad Real / Educativo</p>
-              </a>
-            </li>
-          </ul>
+    <section class="galeria contenedor" aria-labelledby="galeria-titulo">
+      <div class="galeria__cabecera">
+        <div>
+          <p class="etiqueta galeria__etiqueta">Selección de proyectos</p>
+          <h2 class="galeria__titulo" id="galeria-titulo">Espacios en detalle</h2>
         </div>
+        <a class="enlace" href="proyectos.html">Todos los proyectos</a>
       </div>
+
+      <ul class="galeria__lista">
+        <li class="galeria__item galeria__item--1">
+          <a class="galeria__enlace" href="proyectos.html">
+            <figure class="galeria__obra">
+              <div class="galeria__media">
+                <img class="galeria__imagen" src="assets/img/home/la-solana-interior.webp" alt="Interior del instituto, con vigas vistas y ventanas horizontales" width="1200" height="648" loading="lazy">
+              </div>
+              <figcaption class="galeria__pie">
+                <h3 class="galeria__nombre">I.E.S. La Solana</h3>
+                <p class="galeria__lugar">Ciudad Real · Equipamiento educativo</p>
+              </figcaption>
+            </figure>
+          </a>
+        </li>
+        <li class="galeria__item galeria__item--2">
+          <a class="galeria__enlace" href="proyectos/luis-montoto.html">
+            <figure class="galeria__obra">
+              <div class="galeria__media">
+                <img class="galeria__imagen" src="assets/img/home/luis-montoto.webp" alt="Patio de luces visto desde abajo" width="800" height="1000" loading="lazy">
+              </div>
+              <figcaption class="galeria__pie">
+                <h3 class="galeria__nombre">Viviendas en Luis Montoto</h3>
+                <p class="galeria__lugar">Sevilla · Residencial</p>
+              </figcaption>
+            </figure>
+          </a>
+        </li>
+        <li class="galeria__item galeria__item--3">
+          <a class="galeria__enlace" href="proyectos.html">
+            <figure class="galeria__obra">
+              <div class="galeria__media">
+                <img class="galeria__imagen" src="assets/img/home/112-jaen-interior.webp" alt="Escalera del centro de emergencias vista a través de una mampara" width="1000" height="750" loading="lazy">
+              </div>
+              <figcaption class="galeria__pie">
+                <h3 class="galeria__nombre">Centro de Emergencias 112</h3>
+                <p class="galeria__lugar">Jaén · Equipamiento público</p>
+              </figcaption>
+            </figure>
+          </a>
+        </li>
+        <li class="galeria__item galeria__item--4">
+          <a class="galeria__enlace" href="proyectos.html">
+            <figure class="galeria__obra">
+              <div class="galeria__media">
+                <img class="galeria__imagen" src="assets/img/home/colegio-aljarafe.webp" alt="Pasarela exterior del colegio entre árboles" width="1200" height="800" loading="lazy">
+              </div>
+              <figcaption class="galeria__pie">
+                <h3 class="galeria__nombre">Rampa en el Colegio Aljarafe</h3>
+                <p class="galeria__lugar">Sevilla · Accesibilidad</p>
+              </figcaption>
+            </figure>
+          </a>
+        </li>
+        <li class="galeria__item galeria__item--5">
+          <a class="galeria__enlace" href="proyectos.html">
+            <figure class="galeria__obra">
+              <div class="galeria__media">
+                <img class="galeria__imagen" src="assets/img/home/campo-de-criptana.webp" alt="Fachada horizontal de hormigón y rampa de acceso" width="1200" height="667" loading="lazy">
+              </div>
+              <figcaption class="galeria__pie">
+                <h3 class="galeria__nombre">I.E.S. Campo de Criptana</h3>
+                <p class="galeria__lugar">Ciudad Real · Equipamiento educativo</p>
+              </figcaption>
+            </figure>
+          </a>
+        </li>
+        <li class="galeria__item galeria__item--6">
+          <a class="galeria__enlace" href="proyectos.html">
+            <figure class="galeria__obra">
+              <div class="galeria__media">
+                <img class="galeria__imagen" src="assets/img/home/medicina-legal.webp" alt="Galería iluminada por una fachada acristalada" width="1000" height="800" loading="lazy">
+              </div>
+              <figcaption class="galeria__pie">
+                <h3 class="galeria__nombre">Instituto de Medicina Legal</h3>
+                <p class="galeria__lugar">Granada · Equipamiento público</p>
+              </figcaption>
+            </figure>
+          </a>
+        </li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <p class="site-footer__marca" aria-label="Bozzo Arquitectos">
-        <span class="site-footer__marca-linea">Bozzo</span>
-        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">Arquitectos</span>
-      </p>
-
-      <div class="site-footer__bottom">
-        <p class="site-footer__copy texto">&copy; 2026 Bozzo Arquitectos.<br>Rediseño conceptual no oficial · ejercicio académico.</p>
-
-        <ul class="site-footer__nav-list texto-mayus">
-          <li><a class="site-footer__link" href="estudio.html">Estudio</a></li>
-          <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
-          <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
-        </ul>
-
-        <ul class="site-footer__social texto-mayus">
-          <li><a class="site-footer__link" href="#">Instagram</a></li>
-          <li><a class="site-footer__link" href="#">LinkedIn</a></li>
-        </ul>
-
-        <a class="site-footer__legal texto-mayus" href="#">Aviso legal</a>
-        <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba</a>
+  <footer class="pie">
+    <div class="pie__inner contenedor">
+      <div class="pie__marca">
+        <img class="pie__logo" src="assets/img/home/bozzo-logo.png" alt="Bozzo Arquitectos" width="199" height="33">
+        <p class="pie__copy">© 2026 Bozzo Arquitectos</p>
       </div>
+      <address class="pie__direccion">C/ Industria, 3 · Edificio Metropol 2, módulo 26<br>Parque PISA · Mairena del Aljarafe, Sevilla</address>
+      <a class="pie__contacto" href="contacto.html">Contacto</a>
     </div>
+    <p class="pie__nota contenedor">Rediseño conceptual no oficial. © bozzo arquitectos.</p>
   </footer>
 </body>
 </html>
+
 

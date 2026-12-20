@@ -143,3 +143,13 @@ HOME (index.html)
 - Hero: home-1.png (alt "I.E.S. La Solana") → 1312 / 596
 - Tarjeta 02: home-2.png (alt "32 viviendas en Puerto Real") → 802 / 472
 - Tarjeta 03: home-3.png (alt "Centro Cívico en Puerto Real") → 480 / 348, bajada 124px respecto a la 02
+
+<!-- cambio index -->
+Rehaz index.html para que sea exactamente como @referencias/home-nueva.md. Sigue ese archivo al pie de la letra: textos, colores, tamaños, columnas y comportamiento. Las fotos están en assets/img/home/.
+
+- Sustituye todo el contenido actual de index.html (cabecera, hero, obra seleccionada, quiénes somos, proyectos destacados y footer).
+- Pon los estilos de la Home en un archivo nuevo css/home.css, enlazado solo desde index.html, para no romper las otras páginas.
+- Carga Montserrat 300 y 400 desde Google Fonts.
+- Escribe el JS del menú y del carrusel en js/main.js, sin librerías y sin onclick: addEventListener, querySelector dentro de cada bloque, comentarios // MENU y // CARRUSEL.
+- Responsive con los puntos de corte del archivo (640, 768 y 1024 px).
+- Marca el código nuevo con /* IA */ y, al terminar, dime qué archivos cambiaste y si falta alguna imagen.

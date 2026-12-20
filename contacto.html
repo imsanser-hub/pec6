@@ -13,13 +13,29 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <!-- IA -->
+  <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a>
+
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-header__brand" href="index.html" aria-label="Bozzo Arquitectos, inicio">
         <img class="site-header__logo" src="assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="141" height="33">
       </a>
 
-      <nav class="site-nav" aria-label="NavegaciÃ³n principal">
+      <button class="site-header__menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="site-header__menu-texto">Menú</span>
+        <svg class="site-header__menu-icono site-header__menu-icono--abrir" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="site-header__menu-icono-linea" x1="3" y1="7" x2="21" y2="7"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="12" x2="21" y2="12"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <svg class="site-header__menu-icono site-header__menu-icono--cerrar" viewBox="0 0 24 24" aria-hidden="true" hidden>
+          <line class="site-header__menu-icono-linea" x1="4" y1="4" x2="20" y2="20"></line>
+          <line class="site-header__menu-icono-linea" x1="20" y1="4" x2="4" y2="20"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
         <ul class="site-nav__list etiqueta">
           <li class="site-nav__item"><a class="site-nav__link" href="proyectos.html">Proyectos</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="estudio.html">Estudio</a></li>
@@ -35,38 +51,105 @@
   </header>
 
   <main class="site-main" id="contenido-principal">
-    <h1 class="sr-only">Contacto</h1>
+    <section class="pagina-cabecera" aria-labelledby="contacto-titulo">
+      <div class="pagina-cabecera__fila texto">
+        <span class="etiqueta">(06) Contacto</span>
+      </div>
+      <h1 class="pagina-cabecera__titulo" id="contacto-titulo">Contacto</h1>
+      <p class="pagina-cabecera__entradilla texto">C/ Industria, nº 3. Edificio Metropol 2 / 2ª planta, módulo 26. Parque PISA / Mairena del Aljarafe, Sevilla</p>
+    </section>
+
+    <!-- IA -->
+    <section class="contacto-principal" aria-labelledby="hablemos-titulo">
+      <div class="contacto-principal__texto">
+        <h2 class="contacto-principal__titulo" id="hablemos-titulo">Hablemos de tu proyecto</h2>
+        <p class="contacto-principal__cita">“Sus objetivos de negocio e imagen se convierten en estimulantes desafíos a nuestra creatividad.”</p>
+
+        <div class="contacto-datos">
+          <div class="contacto-datos__bloque">
+            <p class="etiqueta contacto-datos__etiqueta">Estudio</p>
+            <p class="texto">C/ Industria, nº 3. Edificio Metropol 2 / 2ª planta, módulo 26. Parque PISA / Mairena del Aljarafe, Sevilla</p>
+          </div>
+          <div class="contacto-datos__bloque">
+            <p class="etiqueta contacto-datos__etiqueta">Redes</p>
+            <div class="contacto-datos__lista texto-mayus">
+              <a class="site-footer__link" href="#">Facebook</a>
+              <a class="site-footer__link" href="#">Twitter</a>
+              <a class="site-footer__link" href="#">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="formulario" action="#" method="post">
+        <div class="formulario__campo">
+          <label class="formulario__etiqueta" for="contacto-nombre">Nombre *</label>
+          <input class="formulario__entrada" id="contacto-nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+        </div>
+        <div class="formulario__campo">
+          <label class="formulario__etiqueta" for="contacto-email">Email *</label>
+          <input class="formulario__entrada" id="contacto-email" name="email" type="email" placeholder="tu@correo.com" required>
+        </div>
+        <div class="formulario__campo">
+          <label class="formulario__etiqueta" for="contacto-asunto">Asunto</label>
+          <input class="formulario__entrada" id="contacto-asunto" name="asunto" type="text" placeholder="Nuevo proyecto">
+        </div>
+        <div class="formulario__campo">
+          <label class="formulario__etiqueta" for="contacto-mensaje">Mensaje</label>
+          <textarea class="formulario__area" id="contacto-mensaje" name="mensaje" placeholder="Cuéntanos qué quieres construir…"></textarea>
+        </div>
+        <div class="formulario__fila">
+          <label class="formulario__casilla" for="contacto-privacidad">
+            <input id="contacto-privacidad" name="privacidad" type="checkbox">
+            Acepto la política de privacidad
+          </label>
+          <button class="boton" type="submit">Enviar mensaje <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </section>
+
+    <section class="plano" aria-label="Plano de situación">
+      <div class="plano__caja">
+        <span class="plano__rotulo">Plano de situación — esquemático</span>
+        <span class="plano__eje plano__eje--vertical" aria-hidden="true"></span>
+        <span class="plano__eje plano__eje--horizontal" aria-hidden="true"></span>
+        <span class="plano__marcador" aria-hidden="true"></span>
+        <span class="plano__texto">Parque PISA / Mairena del Aljarafe, Sevilla</span>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <p class="site-footer__marca" aria-label="Bozzo Arquitectos">
-        <span class="site-footer__marca-linea">Bozzo</span>
-        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">Arquitectos</span>
+      <p class="site-footer__marca" aria-label="bozzo arquitectos">
+        <span class="site-footer__marca-linea">bozzo</span>
+        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">arquitectos</span>
       </p>
 
       <div class="site-footer__bottom">
-        <p class="site-footer__copy texto">&copy; 2026 Bozzo Arquitectos.<br>RediseÃ±o conceptual no oficial Â· ejercicio acadÃ©mico.</p>
+        <p class="site-footer__copy texto">&copy; 2026 bozzo arquitectos<br>Rediseño conceptual no oficial · ejercicio académico.</p>
 
-        <nav class="site-footer__nav" aria-label="NavegaciÃ³n del pie">
+        <nav class="site-footer__nav" aria-label="Navegación del pie">
           <ul class="site-footer__nav-list">
-            <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="estudio.html">Estudio</a></li>
+            <li><a class="site-footer__link" href="estudio.html#metodo">Método</a></li>
+            <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
           </ul>
         </nav>
 
         <div class="site-footer__right">
           <div class="site-footer__social texto-mayus">
-            <a class="site-footer__link" href="#" aria-label="Instagram">Instagram</a>
-            <a class="site-footer__link" href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a class="site-footer__link" href="#">Facebook</a>
+            <a class="site-footer__link" href="#">Twitter</a>
+            <a class="site-footer__link" href="#">Instagram</a>
           </div>
-          <a class="site-footer__legal texto-mayus" href="#">Aviso legal</a>
-          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba</a>
+          <div class="site-footer__legal texto-mayus"><a href="#">Aviso legal</a> · <a href="#">Privacidad</a></div>
+          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba ↑</a>
         </div>
       </div>
+      <p class="site-footer__nota texto">Rediseño conceptual no oficial. © bozzo arquitectos.</p>
     </div>
   </footer>
 </body>
 </html>
-

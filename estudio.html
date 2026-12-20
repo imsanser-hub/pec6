@@ -13,13 +13,29 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <!-- IA -->
+  <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a>
+
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-header__brand" href="index.html" aria-label="Bozzo Arquitectos, inicio">
         <img class="site-header__logo" src="assets/img/logo-bozzo.png" alt="Bozzo Arquitectos" width="141" height="33">
       </a>
 
-      <nav class="site-nav" aria-label="NavegaciÃ³n principal">
+      <button class="site-header__menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="site-header__menu-texto">Menú</span>
+        <svg class="site-header__menu-icono site-header__menu-icono--abrir" viewBox="0 0 24 24" aria-hidden="true">
+          <line class="site-header__menu-icono-linea" x1="3" y1="7" x2="21" y2="7"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="12" x2="21" y2="12"></line>
+          <line class="site-header__menu-icono-linea" x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <svg class="site-header__menu-icono site-header__menu-icono--cerrar" viewBox="0 0 24 24" aria-hidden="true" hidden>
+          <line class="site-header__menu-icono-linea" x1="4" y1="4" x2="20" y2="20"></line>
+          <line class="site-header__menu-icono-linea" x1="20" y1="4" x2="4" y2="20"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
         <ul class="site-nav__list etiqueta">
           <li class="site-nav__item"><a class="site-nav__link" href="proyectos.html">Proyectos</a></li>
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--activo" href="estudio.html" aria-current="page">Estudio</a></li>
@@ -35,8 +51,72 @@
   </header>
 
   <main class="site-main" id="contenido-principal">
-    <h1 class="sr-only">Estudio</h1>
+    <section class="pagina-cabecera" aria-labelledby="estudio-titulo">
+      <div class="pagina-cabecera__fila texto">
+        <span class="etiqueta">(01) El Estudio</span>
+        <span class="pagina-cabecera__dato">Sevilla — España</span>
+      </div>
+      <h1 class="pagina-cabecera__titulo" id="estudio-titulo">El Estudio</h1>
+      <p class="pagina-cabecera__entradilla texto">Servicios de arquitectura e ingeniería, dentro de un enfoque integral, comprometidos con la calidad, el cumplimiento y la eficiencia.</p>
+    </section>
+
     <!-- IA -->
+    <section class="seccion" aria-labelledby="quienes-titulo">
+      <div class="seccion__cabecera">
+        <p class="etiqueta">(02) Quiénes somos</p>
+        <h2 class="seccion__titulo" id="quienes-titulo">Empresa con sede en Sevilla y vocación internacional</h2>
+      </div>
+      <div class="seccion__textos texto">
+        <p class="seccion__texto">Con más de 20 años de experiencia, hemos concebido proyectos innovadores, contemporáneos y funcionales. Formamos un equipo interdisciplinar, dinámico y eficiente, integrado por arquitectos, arquitectos técnicos, ingenieros y diseñadores que aportan una visión global a cada proyecto.</p>
+        <p class="seccion__texto">Contamos con herramientas de alta tecnología que nos permiten brindar el mejor servicio en términos de diseño, estructura y administración de proyectos. Utilizamos metodologías de trabajo colaborativo (Building Information Modeling) para concebir diseños arquitectónicos de mayor calidad y precisión.</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="metodo" aria-labelledby="metodo-titulo">
+      <div class="seccion__cabecera">
+        <p class="etiqueta">(03) Cómo trabajamos</p>
+        <h2 class="seccion__titulo" id="metodo-titulo">Una visión global en cada proyecto</h2>
+      </div>
+      <div class="metodo__lista">
+        <div class="metodo__fila">
+          <span class="etiqueta">01</span>
+          <h3 class="metodo__titulo">Más de 20 años</h3>
+          <span class="etiqueta">Experiencia</span>
+          <p class="texto">Proyectos innovadores, contemporáneos y funcionales.</p>
+        </div>
+        <div class="metodo__fila">
+          <span class="etiqueta">02</span>
+          <h3 class="metodo__titulo">Equipo interdisciplinar</h3>
+          <span class="etiqueta">Equipo</span>
+          <p class="texto">Arquitectos, arquitectos técnicos, ingenieros y diseñadores con una visión global.</p>
+        </div>
+        <div class="metodo__fila">
+          <span class="etiqueta">03</span>
+          <h3 class="metodo__titulo">Alta tecnología</h3>
+          <span class="etiqueta">Herramientas</span>
+          <p class="texto">Diseño, estructura y administración de proyectos con herramientas de alta tecnología.</p>
+        </div>
+        <div class="metodo__fila">
+          <span class="etiqueta">04</span>
+          <h3 class="metodo__titulo">Building Information Modeling</h3>
+          <span class="etiqueta">Metodología</span>
+          <p class="texto">Trabajo colaborativo para concebir diseños de mayor calidad y precisión.</p>
+        </div>
+        <div class="metodo__fila">
+          <span class="etiqueta">05</span>
+          <h3 class="metodo__titulo">Control de obra</h3>
+          <span class="etiqueta">Gestión</span>
+          <p class="texto">Programa de control y gestión administrativa con seguimiento diario de cada obra, compartido con el cliente.</p>
+        </div>
+        <div class="metodo__fila">
+          <span class="etiqueta">06</span>
+          <h3 class="metodo__titulo">Alianzas estratégicas</h3>
+          <span class="etiqueta">Clientes</span>
+          <p class="texto">Relaciones sólidas y permanentes basadas en la calidad y en el cumplimiento de plazos y presupuestos.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="estudio-fotos" aria-label="Imágenes del estudio">
       <figure class="estudio-fotos__item estudio-fotos__item--granada">
         <img class="estudio-fotos__imagen estudio-fotos__imagen--granada" src="assets/img/112-granada.png" alt="112 Granada" width="898" height="560" loading="lazy">
@@ -47,37 +127,44 @@
         <figcaption class="estudio-fotos__pie texto">I.E.S. Campo de Criptana</figcaption>
       </figure>
     </section>
+
+    <section class="seccion seccion--cierre" aria-labelledby="cierre-titulo">
+      <h2 class="cierre__frase" id="cierre-titulo">Sus objetivos de negocio e imagen se convierten en estimulantes desafíos a nuestra creatividad.</h2>
+      <a class="boton" href="contacto.html">Hablemos de tu proyecto <span aria-hidden="true">&nearr;</span></a>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <p class="site-footer__marca" aria-label="Bozzo Arquitectos">
-        <span class="site-footer__marca-linea">Bozzo</span>
-        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">Arquitectos</span>
+      <p class="site-footer__marca" aria-label="bozzo arquitectos">
+        <span class="site-footer__marca-linea">bozzo</span>
+        <span class="site-footer__marca-linea site-footer__marca-linea--derecha">arquitectos</span>
       </p>
 
       <div class="site-footer__bottom">
-        <p class="site-footer__copy texto">&copy; 2026 Bozzo Arquitectos.<br>RediseÃ±o conceptual no oficial Â· ejercicio acadÃ©mico.</p>
+        <p class="site-footer__copy texto">&copy; 2026 bozzo arquitectos<br>Rediseño conceptual no oficial · ejercicio académico.</p>
 
-        <nav class="site-footer__nav" aria-label="NavegaciÃ³n del pie">
+        <nav class="site-footer__nav" aria-label="Navegación del pie">
           <ul class="site-footer__nav-list">
-            <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="estudio.html">Estudio</a></li>
+            <li><a class="site-footer__link" href="estudio.html#metodo">Método</a></li>
+            <li><a class="site-footer__link" href="proyectos.html">Proyectos</a></li>
             <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
           </ul>
         </nav>
 
         <div class="site-footer__right">
           <div class="site-footer__social texto-mayus">
-            <a class="site-footer__link" href="#" aria-label="Instagram">Instagram</a>
-            <a class="site-footer__link" href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a class="site-footer__link" href="#">Facebook</a>
+            <a class="site-footer__link" href="#">Twitter</a>
+            <a class="site-footer__link" href="#">Instagram</a>
           </div>
-          <a class="site-footer__legal texto-mayus" href="#">Aviso legal</a>
-          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba</a>
+          <div class="site-footer__legal texto-mayus"><a href="#">Aviso legal</a> · <a href="#">Privacidad</a></div>
+          <a class="site-footer__top texto-mayus" href="#contenido-principal">Volver arriba ↑</a>
         </div>
       </div>
+      <p class="site-footer__nota texto">Rediseño conceptual no oficial. © bozzo arquitectos.</p>
     </div>
   </footer>
 </body>
 </html>
-
