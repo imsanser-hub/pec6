@@ -2,6 +2,79 @@
 "use strict";
 
 // IA
+// MENU
+(function () {
+  const boton = document.querySelector(".site-header__menu-boton");
+  const nav = document.getElementById("menu-principal");
+
+  if (!boton || !nav) {
+    return;
+  }
+
+  const texto = boton.querySelector(".site-header__menu-texto");
+  const iconoAbrir = boton.querySelector(".site-header__menu-icono--abrir");
+  const iconoCerrar = boton.querySelector(".site-header__menu-icono--cerrar");
+  const media = window.matchMedia ? window.matchMedia("(max-width: 768px)") : { matches: false };
+
+  function actualizar(abierto) {
+    boton.setAttribute("aria-expanded", abierto ? "true" : "false");
+    nav.hidden = !abierto;
+
+    if (iconoAbrir) {
+      iconoAbrir.hidden = abierto;
+    }
+
+    if (iconoCerrar) {
+      iconoCerrar.hidden = !abierto;
+    }
+
+    if (texto) {
+      texto.textContent = abierto ? "Cerrar menú" : "Menú";
+    }
+  }
+
+  function aplicar() {
+    if (media.matches) {
+      actualizar(false);
+    } else {
+      boton.setAttribute("aria-expanded", "false");
+      nav.hidden = false;
+
+      if (iconoAbrir) {
+        iconoAbrir.hidden = false;
+      }
+
+      if (iconoCerrar) {
+        iconoCerrar.hidden = true;
+      }
+
+      if (texto) {
+        texto.textContent = "Menú";
+      }
+    }
+  }
+
+  aplicar();
+
+  boton.addEventListener("click", function () {
+    actualizar(boton.getAttribute("aria-expanded") !== "true");
+  });
+
+  document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape" && boton.getAttribute("aria-expanded") === "true") {
+      actualizar(false);
+      boton.focus();
+    }
+  });
+
+  if (media.addEventListener) {
+    media.addEventListener("change", aplicar);
+  } else if (media.addListener) {
+    media.addListener(aplicar);
+  }
+})();
+
+// IA
 // CARRUSEL
 (function () {
   const carrusel = document.querySelector(".carrusel");
@@ -92,9 +165,23 @@
 
   const botones = filtros.querySelectorAll("[data-filtro]");
   const elementos = document.querySelectorAll("[data-tipo]");
+  const proyectos = rejilla.querySelectorAll("[data-tipo]");
+  const estado = document.querySelector("[data-filtros-estado]");
 
   if (!botones.length || !elementos.length) {
     return;
+  }
+
+  function anunciar(valor) {
+    if (!estado) {
+      return;
+    }
+
+    const visibles = Array.prototype.slice.call(proyectos).filter(function (proyecto) {
+      return valor === "todos" || proyecto.dataset.tipo === valor;
+    }).length;
+
+    estado.textContent = "Mostrando " + visibles + " de " + proyectos.length + " proyectos";
   }
 
   botones.forEach(function (boton) {
@@ -110,8 +197,12 @@
       elementos.forEach(function (elemento) {
         elemento.classList.toggle("oculto", valor !== "todos" && elemento.dataset.tipo !== valor);
       });
+
+      anunciar(valor);
     });
   });
+
+  anunciar("todos");
 })();
 
 // IA

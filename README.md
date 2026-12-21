@@ -91,4 +91,4 @@ Todos los prompts, en orden, están en [PROMPTS.md](PROMPTS.md). El historial, e
 | Errores típicos | Clases que no coinciden, media queries mal colocadas | Inventa rutas, deja `[texto pendiente]`, duplica reglas CSS, rejillas que se salen en móvil |
 | Control | Total | Hay que revisar cada cambio; la IA cambia cosas que no pediste |
 
-**Conclusión:** [3-4 frases con tu opinión: qué fue más rápido con la IA, qué fue más difícil de controlar, qué aprendiste y qué harías distinto la próxima vez.]
+**Conclusión:** El trabajo de ia facilita el proceso a la hora de generar un código para el diseño realizado, sin embargo complica la comprension de la tematica y el desarrollo completo de un trabajo.
